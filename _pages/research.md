@@ -7,7 +7,7 @@ author_profile: true
 ## Working Papers
 
 **When Words Are Standardized: Visual Disclosure and IPO Underpricing**  
-with Katie Moon (KAIST) and Joonki Noh (University of Central Florida)
+with [Katie Moon](https://sites.google.com/site/skatiemoon/) (KAIST) and [Joonki Noh](https://business.ucf.edu/person/joonki-noh/) (University of Central Florida)
 
 <!--Abstract: -->
 
