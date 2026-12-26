@@ -7,11 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in Finance at KAIST. My research interests include corporate finance, corporate innovation, textual analysis, and asset pricing.
+I am a PhD candidate in Finance at KAIST. My research interests include corporate finance, corporate innovation, textual analysis, and asset pricing. 
+
+I will be on the 2027–28 job market.
 
 ## Working Papers
 
-**[When Words Are Standardized: Visual Disclosure and IPO Underpricing](/publication/visual-disclosure-ipo)**  
+**When Words Are Standardized: Visual Disclosure and IPO Underpricing**  
 with Katie Moon and Joonki Noh
 
 ## Contact
