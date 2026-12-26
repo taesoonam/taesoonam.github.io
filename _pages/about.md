@@ -7,9 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in Finance at KAIST. My research interests include [corporate finance], [corporate disclosure], [textual analysis], and [asset pricing].
-
-# My advisor is Professor [이름].
+I am a PhD candidate in Finance at KAIST. My research interests include corporate finance, corporate innovation, textual analysis, and asset pricing.
 
 ## Working Papers
 
