@@ -11,7 +11,7 @@ with [Katie Moon](https://sites.google.com/site/skatiemoon/) (KAIST) and [Joonki
 
 Presentations: Sydney Banking and Financial Stability Conference (SBFC), *Conference on Asia-Pacific Financial Markets (CAFM), *Global AI Finance Research Conference, *Asia-Pacific Corporate Finance Online Workshop (ACFOW)
 
-* : Presented by a coauthor
+(* : Presented by a coauthor)
 
 <!--Abstract: -->
 
