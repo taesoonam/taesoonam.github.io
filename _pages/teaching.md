@@ -4,17 +4,23 @@ title: "Teaching"
 author_profile: true
 ---
 
+## Instructor
+
 ### Essentials of Finance
-<small>Lecturer · Undergraduate · Hankuk University of Foreign Studies · Spring 2026–2027</small>
-
-### Python Programming Session
-<small>Lecturer · Pre-semester, DFMBA and MFE · KAIST College of Business · 2023–2027</small>
-
-### Natural Language Processing for Finance
-<small>Teaching Assistant (Prof. Katie Moon) · MFE and PhD · KAIST College of Business · Fall 2026</small>
+<small>Undergraduate · Hankuk University of Foreign Studies · Spring 2026–2027</small>
 
 ### Financial Management
-<small>Lecturer · Undergraduate · Hankuk University of Foreign Studies · Spring 2025</small>
+<small>Undergraduate · Hankuk University of Foreign Studies · Spring 2025</small>
 
-### Financial Database Session
-<small>Lecturer · Pre-semester, FMBA · KAIST College of Business · 2022</small>
+## Teaching Assistant
+
+### Natural Language Processing for Finance
+<small>MFE and PhD · KAIST College of Business · Fall 2026 · Prof. Katie Moon</small>
+
+## Pre-semester Sessions
+
+### Python Programming
+<small>Lecturer · DFMBA and MFE · KAIST College of Business · 2023–2027</small>
+
+### Financial Database
+<small>Lecturer · FMBA · KAIST College of Business · 2022</small>
